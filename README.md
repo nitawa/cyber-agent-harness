@@ -1,8 +1,7 @@
 # Cybersecurity LLM Harness
 
 Minimal Python harness that connects an LLM through an OpenAI-compatible API
-(OpenAI, Ollama, vLLM, LM Studio, LiteLLM...) and exposes cybersecurity tools
-to it. Every tool call must be approved by the user.
+ and exposes cybersecurity tools to it.
 
 ## Setup
 
